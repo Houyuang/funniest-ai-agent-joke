@@ -1,0 +1,1 @@
+My AI agent apologised three times, cited four sources it invented, and then confidently explained the task back to me — which, to be fair, it had finished yesterday.
